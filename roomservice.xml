@@ -1,24 +1,20 @@
 <manifest>
 
     <!-- Device tree -->
-    <project name="kolak-devs/device_realme_even_rui4" path="device/realme/even" remote="github" revision="lineage-23.2" />
+    <project name="kolak-devs/device_realme_even_rui4" path="device/realme/even" remote="github" revision="lineage-24.0" />
 
     <!-- Kernel tree -->
-    <project name="Badmaneers/kernel_realme_even" path="kernel/realme/even" remote="github" revision="rui4-clean" />
+    <project name="Badmaneers/kernel_realme_even-6.6" path="kernel/realme/even" remote="github" revision="even-6.6" />
 
     <!--Vendor -->
-    <project path="vendor/realme/even" name="kolak-devs/vendor_realme_even_rui4" remote="github" revision="seventeen-dev" />
+    <project path="vendor/realme/even" name="kolak-devs/vendor_realme_even_rui4" remote="github" revision="los-24.0-6.6" />
 
     <!--Oplus hw -->
-    <project path="hardware/oplus" name="evolution-x-devices/hardware_oplus" remote="github" revision="cnb" />
+    <project path="hardware/oplus" name="LineageOS/android_hardware_oplus" remote="github" revision="lineage-24.0" />
     
     <!-- Mediatek hw -->
-    <project name="evolution-x-devices/hardware_mediatek" path="hardware/mediatek" remote="github" revision="cnb" />
+    <project name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" remote="github" revision="lineage-24.0" />
 
     <!-- Mediatek sepolicy -->
     <project name="LineageOS/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="github" revision="lineage-24.0" />
-
-    <!-- Dolby -->
-    <project name="evolution-x-devices/hardware_dolby" path="hardware/dolby" remote="github" revision="cnb" />
-
 </manifest>
